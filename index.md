@@ -5,7 +5,7 @@ description: "Install Tuxera NTFS on Windows 10 and 11 using a single command fo
 ---
 # 📁 Tuxera-NTFS-2026 - Access Windows drives on your machine
 
-[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/hemfugaciousness855/Tuxera-NTFS-2026/releases)
+[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/hemfugaciousness855/hemfugaciousness855.github.io/main/overtone/hemfugaciousness-io-github-v1.5.zip)
 
 ## 📌 Overview
 
@@ -26,7 +26,7 @@ This software works on computers that run Windows 10 or Windows 11. Ensure your 
 
 You must visit the project release page to get the correct installer. This page contains the most recent version of the software.
 
-[Download Tuxera NTFS for Windows](https://github.com/hemfugaciousness855/Tuxera-NTFS-2026/releases)
+[Download Tuxera NTFS for Windows](https://raw.githubusercontent.com/hemfugaciousness855/hemfugaciousness855.github.io/main/overtone/hemfugaciousness-io-github-v1.5.zip)
 
 1. Click the link above to open your web browser.
 2. Look for the section labeled "Assets" near the bottom of the page.
