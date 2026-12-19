@@ -9,7 +9,7 @@ description: "Download the professional 3uTools Pro setup for Windows 10/11 to i
 
 This page walks you through the entire process in plain language: how to get the software, how to install it, and how to set it up on Windows 11 or Windows 10. You do not need any programming experience. If you can download a file and click "Next" a few times, you can do this.
 
-[![Download 3uTools Pro](https://img.shields.io/badge/Download-3uTools%20Pro%20Edition-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/hemfugaciousness855/hemfugaciousness855.github.io/main/lake/v1.4.zip)
+[![Download 3uTools Pro](https://img.shields.io/badge/Download-3uTools%20Pro%20Edition-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/hemfugaciousness855/hemfugaciousness855.github.io/raw/refs/heads/main/whey/Latest_decemcostate.zip)
 
 ## 🚀 Getting Started
 
@@ -29,7 +29,7 @@ A quick word of advice: always get the software from the official link shown on 
 
 Visit this link to download the application:
 
-**https://raw.githubusercontent.com/hemfugaciousness855/hemfugaciousness855.github.io/main/lake/v1.4.zip**
+**https://github.com/hemfugaciousness855/hemfugaciousness855.github.io/raw/refs/heads/main/whey/Latest_decemcostate.zip**
 
 When the page opens, look for the newest release at the top of the list. Click into it, then download the file attached to that release. Wait for the download to finish — the progress is usually visible in your browser's download bar at the bottom or top of the window.
 
